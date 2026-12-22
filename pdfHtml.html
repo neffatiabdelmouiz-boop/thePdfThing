@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create a profile PDF</title>
+</head>
+<body>
+  <h1>Create a profile PDF</h1>
+
+  <form action="/profile.pdf" method="post" enctype="multipart/form-data">
+    <label>
+      Name:
+      <input type="text" name="name" required>
+    </label>
+
+    <label>
+      Picture:
+      <input type="file" name="picture" accept="image/*" required>
+    </label>
+
+    <button type="submit">Create PDF</button>
+  </form>
+</body>
+</html>
